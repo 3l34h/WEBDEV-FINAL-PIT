@@ -2,9 +2,9 @@ Dear Data is a simple social media prototype where people can share their though
 
 ## Technologies Used
 
-- **HTML** – Used to create the structure of the website.
-- **CSS** – Used to design the website, including its colors, fonts, and layout.
-- **JavaScript** – Used to make buttons and other features work.
+- **HTML** 
+- **CSS** 
+- **JavaScript** 
 
 ## Website Pages
 
@@ -16,10 +16,10 @@ Dear Data is a simple social media prototype where people can share their though
 
 ## Project Folder Structure
 
-- `index.html` – The main page of the website.
-- `pages/` – Contains the other HTML pages.
-- `src/css/style.css` – Contains the website's design.
-- `src/js/script.js` – Contains the JavaScript code.
+- `index.html` – Main page
+- `pages/` – Other pages
+- `src/css/style.css` – Design
+- `src/js/script.js` – Script
 
 ## How to Open the Website
 
