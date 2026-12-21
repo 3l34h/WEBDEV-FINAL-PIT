@@ -1,0 +1,331 @@
+<!-- index -->
+
+
+body {
+    margin: 0;
+    background-color: #f8f7f2;
+    color: #30372f;
+    font-family: Arial, sans-serif;
+}
+
+span {
+    color: #75866a;
+}
+
+a {
+    text-decoration: none;
+    color: #30372f;
+}
+
+.navbar {
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 35px;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 14px;
+}
+
+.join-button {
+    display: inline-block;
+    background-color: #52664d;
+    color: white;
+    padding: 13px 22px;
+}
+
+.intro {
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.intro-text {
+    width: 55%;
+}
+
+.small-title {
+    color: #75866a;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.intro h1 {
+    font-size: 48px;
+    line-height: 1.25;
+    margin: 20px 0;
+}
+
+.description {
+    color: #777b73;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.closing-section {
+    background-color: #394a35;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.closing-section .small-title {
+    color: #d0ddc8;
+}
+
+.closing-section h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.closing-section  p {
+    color: #e0e6dc;
+    margin-bottom: 25px;
+}
+
+.footer {
+    padding: 35px 8%;
+    text-align: center;
+}
+
+.footer p {
+    color: #777b73;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+                                                  
+
+
+<!-- LOG-IN -->
+
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 30px 15px;
+}
+
+.login-card {
+    width: 350px;
+    max-width: 100%;
+    padding: 30px;
+    background-color: white;
+}
+
+.login-card label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 10px;
+}
+
+.login-card button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 12px;
+    background-color: #52664d;
+    color: white;
+}
+
+.login-card button:hover {
+    background-color: #394a35;
+}
+
+
+
+
+
+<!-- HOME FEED -->
+
+
+
+.feed-container {
+    width: 600px;
+    max-width: 90%;
+    margin: 40px auto;
+}
+
+.feed-container h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+
+.post-box {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.post-box h3 {
+    margin-top: 0;
+    font-size: 17px;
+}
+
+.post-box input {
+    width: 100%;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.post-options {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.post-options label {
+    font-size: 12px;
+}
+
+.post-options button {
+    padding: 10px 15px;
+    margin-left: auto;
+    background-color: #52664d;
+    color: white;
+}
+
+.post {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 18px;
+}
+
+.post h3 {
+    margin: 0 0 5px;
+    font-size: 16px;
+}
+
+.post-author {
+    margin: 0;
+    color: #777b73;
+    font-size: 12px;
+}
+
+.post-content {
+    margin: 20px 0;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.like-button {
+    padding: 8px 12px;
+    background-color: #f1f2ec;
+    color: #394a35;
+}
+
+.like-button:hover {
+    background-color: #e3e7dc;
+}
+
+
+
+
+
+<!-- PROFILE PAGE -->
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    padding: 50px 15px;
+}
+
+.profile-card {
+    width: 450px;
+    max-width: 100%;
+    padding: 30px;
+    background-color: white;
+    text-align: center;
+}
+
+.profile-picture {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto;
+    background-color: #75866a;
+    color: white;
+    font-size: 35px;
+    line-height: 80px;
+}
+
+.profile-card h2 {
+    margin-bottom: 5px;
+}
+
+.username {
+    color: #777b73;
+    font-size: 14px;
+}
+
+
+.profile-info {
+    padding: 15px;
+    background-color: #f8f7f2;
+    text-align: left;
+}
+
+.profile-info p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.profile-card button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #52664d;
+    color: white;
+}
+
+.profile-card button:hover {
+    background-color: #394a35;
+}
+
+
+
+<!-- about --> 
+
+
+
+.about-container {
+    width: 750px;
+    max-width: 90%;
+    margin: 100px auto;
+    min-height: 40vh;
+}
+
+.about-container h1 {
+    color: #394a35;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-description {
+    color: #666b62;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
