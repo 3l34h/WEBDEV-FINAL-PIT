@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Dear Data</title>
+    <link rel="stylesheet" href="../src/css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <h2><a href="../index.html">dear <span>data.</span></a></h2>
+
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="login.html">Log In</a>
+        </div>
+    </div>
+
+    <!-- REGISTER CONTAINER -->
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <h2>Create an Account</h2>
+
+            <form id="registerForm">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your name" required>
+
+                <label for="registerEmail">Email Address</label>
+                <input type="email" id="registerEmail"
+                    placeholder="Enter your email" required>
+
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword"
+                    placeholder="Create a password" required>
+
+                <button type="submit">Register</button>
+
+                <p id="registerMessage"></p>
+
+            </form>
+
+            <p>Already have an account?
+                <a href="login.html">Log in</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>© 2026 Dear Data. Educational prototype.</p>
+    </div>
+
+    <!-- AXIOS -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <!-- JAVASCRIPT -->
+    <script src="../src/js/script.js"></script>
+
+</body>
+</html>

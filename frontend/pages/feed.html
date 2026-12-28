@@ -9,12 +9,11 @@
 
 <body>
 
-
     <!-- NAVBAR -->
     <div class="navbar">
-        <h2><a href="../index.html">dear <span>data.</span></a></h2>
+        <h2><a href="feed.html">dear <span>data.</span></a></h2>
 
-	<!-- NAVLINKS -->
+        <!-- NAVLINKS -->
         <div class="nav-links">
             <a href="feed.html">Home</a>
             <a href="profile.html">Profile</a>
@@ -26,8 +25,7 @@
 
         <h2>Your Feed</h2>
 
-	<!-- POST BOX -->
-
+        <!-- POST BOX -->
         <div class="post-box">
             <h3>What's on your mind?</h3>
 
@@ -37,8 +35,7 @@
                     placeholder="Write something meaningful..."
                     required>
 
-		<!-- POST OPTIONS -->
-
+                <!-- POST OPTIONS -->
                 <div class="post-options">
                     <button type="submit">Share Post</button>
                 </div>
@@ -46,42 +43,20 @@
             </form>
         </div>
 
-	<!-- POSTS -->
-
-        <div id="posts">
-
-    	    <!-- POST -->
-
-            <div class="post">
-                <h3>Sino Ka</h3>
-
-		<!-- POST AUTHOR -->
-
-                <p class="post-author">@cnukah</p>
-
-    		<!-- POST CONTENT -->
-
-                <p class="post-content">
-		  mahirap ba aq mahalien?
-                </p>
-
-   		 <!-- LIEK BUTTON -->
-
-                <button class="like-button" type="button"
-                    onclick="likePost(this)">♡ Like</button>
-            </div>
-
-        </div>
+        <!-- POSTS -->
+        <div id="posts"></div>
 
     </div>
 
-
     <!-- FOOTER -->
-
     <div class="footer">
         <p>© 2026 Dear Data. Educational prototype.</p>
     </div>
 
+    <!-- AXIOS -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <!-- JAVASCRIPT -->
     <script src="../src/js/script.js"></script>
 
 </body>

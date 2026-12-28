@@ -11,12 +11,10 @@
 
     <!-- NAVBAR -->
     <div class="navbar">
-        <h2><a href="../index.html">dear <span>data.</span></a></h2>
-
-        <!-- NAV-LINKS -->
+        <h2><a href="feed.html">dear <span>data.</span></a></h2>
 
         <div class="nav-links">
-            <a href="../index.html">Home</a>
+            <a href="feed.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="feed.html">Feed</a>
         </div>
@@ -25,24 +23,23 @@
     <!-- PROFILE CONTAINER -->
     <div class="profile-container">
 
-        <!-- PROFILE-CARD -->
-
         <div class="profile-card">
 
-	    <!-- PROFILE-PICTURE -->
+            <div class="profile-picture" id="profilePicture">D</div>
 
-            <div class="profile-picture">C</div>
-
-            <h2>Cnu Kha</h2>
-            <p class="username">@cnuaq</p>
+            <h2 id="profileName">User Name</h2>
+            <p class="username" id="profileEmail">user@email.com</p>
 
             <button type="button" onclick="editProfile()">
                 Edit Profile
             </button>
 
-            <!-- PROFILEMESSAGE -->
+            <button type="button" onclick="logout()">
+                Log Out
+            </button>
 
             <p id="profileMessage"></p>
+
         </div>
 
     </div>
