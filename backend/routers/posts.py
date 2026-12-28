@@ -88,3 +88,17 @@ async def like_post(
         session.commit()
 
         return {"status": "success", "message": "Post liked"}
+
+# display posts liked by the logged-in user
+@router.get("/liked")
+async def get_liked_posts(
+    user_id: str = Depends(verify_token)
+):
+    with Session(engine) as session:
+        statement = select(Likes).where(
+            Likes.user_id == int(user_id)
+        )
+
+        results = session.exec(statement).all()
+
+        return [like.post_id for like in results]

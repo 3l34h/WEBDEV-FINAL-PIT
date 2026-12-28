@@ -167,9 +167,6 @@ async function likePost(button, postId) {
     }
 }
 
-
-// PROFILE
-
 // PROFILE
 
 var profileName = document.getElementById("profileName");
