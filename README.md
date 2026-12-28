@@ -70,6 +70,7 @@ Dear Data is a simple social media prototype where people can share their though
     │   │
     │   └── index.html
     │
+    ├── requirements.txt
     ├── .env
     ├── .gitignore
     └── README.md
@@ -80,7 +81,7 @@ Dear Data is a simple social media prototype where people can share their though
 
 Open the terminal and install the required packages:
 
-    pip install fastapi uvicorn sqlmodel python-jose passlib[bcrypt] python-dotenv
+    pip install -r requirements.txt
 
 ### 2. Configure Environment Variables
 
