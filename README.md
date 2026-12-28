@@ -1,6 +1,6 @@
 # Dear Data
 
-Dear Data is a simple social media prototype where people can share their thoughts, express themselves, and connect with others through meaningful conversations.
+Dear Data is a simple social media prototype where people can share their thoughts, express themselves, and connect with others through meaningful conversations. It was developed as an educational project to demonstrate frontend development, backend development, database management, API integration, and user authentication.
 
 ## Technologies Used
 
@@ -101,7 +101,8 @@ Open the terminal and navigate to the backend folder:
 
 Start the FastAPI server:
 
-    uvicorn app:app --reload --host 0.0.0.0
+    uvicorn app:app --reload (for regular computer)
+    uvicorn app:app —- reload --host 0.0.0.0 
 
 The API documentation can be accessed through:
 
@@ -172,6 +173,6 @@ Dear Data uses JWT (JSON Web Token) for user authentication.
 - Profile editing is not yet available.
 - Liked button appearance resets after refreshing the feed, although likes are stored in the database.
 
-## Project Purpose
+## Development Environment
 
-Dear Data was developed as an educational project to demonstrate frontend development, backend development, database management, API integration, and user authentication.
+Dear Data was developed using Visual Studio Code through GitHub Codespaces. The project can also be run in other environments that support Python and the required dependencies.
