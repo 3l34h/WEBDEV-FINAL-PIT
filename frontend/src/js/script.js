@@ -90,9 +90,21 @@ if (postForm != null) {
 
 async function loadPosts() {
     var postsContainer = document.getElementById("posts");
+    var token = localStorage.getItem("token");
 
     try {
         var response = await axios.get(API_URL + "/posts/");
+
+        var likedResponse = await axios.get(
+            API_URL + "/posts/liked",
+            {
+                headers: {
+                    Authorization: "Bearer " + token
+                }
+            }
+        );
+
+        var likedPosts = likedResponse.data;
 
         postsContainer.innerHTML = "";
 
@@ -115,8 +127,14 @@ async function loadPosts() {
             var likeButton = document.createElement("button");
             likeButton.className = "like-button";
             likeButton.type = "button";
-            likeButton.textContent = "♡ Like";
-            likeButton.dataset.liked = "false";
+
+            if (likedPosts.includes(post.id)) {
+                likeButton.dataset.liked = "true";
+                likeButton.textContent = "♥ Liked";
+            } else {
+                likeButton.dataset.liked = "false";
+                likeButton.textContent = "♡ Like";
+            }
 
             likeButton.onclick = function() {
                 likePost(this, post.id);
@@ -135,7 +153,6 @@ async function loadPosts() {
         console.log(error);
     }
 }
-
 
 // LIKE AND UNLIKE
 
