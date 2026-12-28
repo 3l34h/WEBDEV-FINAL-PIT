@@ -104,9 +104,11 @@ Start the FastAPI server:
     uvicorn app:app --reload (for regular computer)
     uvicorn app:app —- reload --host 0.0.0.0 
 
-The API documentation can be accessed through:
+The API documentation can be accessed through FastAPI's Swagger UI:
 
-    http://localhost:8000/docs
+     http://localhost:8000/docs
+
+Alternatively, you can use Postman to send HTTP requests and test the API endpoints.
 
 ### 4. Run the Frontend
 
