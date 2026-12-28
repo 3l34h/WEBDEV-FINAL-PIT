@@ -30,12 +30,12 @@ if (loginForm != null) {
 
                 window.location.href = "feed.html";
             } else {
-                message.innerHTML = response.data.message;
+                message.textContent = response.data.message;
             }
 
         } catch (error) {
             console.log(error);
-            message.innerHTML = "Login failed. Please check your email and password.";
+            message.textContent = "Login failed. Please check your email and password.";
         }
     };
 }
@@ -154,6 +154,7 @@ async function loadPosts() {
     }
 }
 
+
 // LIKE AND UNLIKE
 
 async function likePost(button, postId) {
@@ -184,6 +185,7 @@ async function likePost(button, postId) {
     }
 }
 
+
 // PROFILE
 
 var profileName = document.getElementById("profileName");
@@ -194,17 +196,20 @@ if (profileName != null) {
     if (user == null) {
         window.location.href = "login.html";
     } else {
-        document.getElementById("profileName").innerHTML = user.name;
-        document.getElementById("profileEmail").innerHTML = user.email;
-        document.getElementById("profilePicture").innerHTML =
+        document.getElementById("profileName").textContent = user.name;
+        document.getElementById("profileEmail").textContent = user.email;
+        document.getElementById("profilePicture").textContent =
             user.name.charAt(0).toUpperCase();
     }
 }
 
+
+// EDIT PROFILE
+
 function editProfile() {
     var message = document.getElementById("profileMessage");
 
-    message.innerHTML = "Profile editing is not available yet.";
+    message.textContent = "Profile editing is not available yet.";
 }
 
 
@@ -232,18 +237,19 @@ if (registerForm != null) {
             );
 
             if (response.data.status == "success") {
-                message.innerHTML = "Registration successful! You can now log in.";
+                message.textContent = "Registration successful! You can now log in.";
                 registerForm.reset();
             } else {
-                message.innerHTML = response.data.message;
+                message.textContent = response.data.message;
             }
 
         } catch (error) {
             console.log(error);
-            message.innerHTML = "Registration failed. Please try again.";
+            message.textContent = "Registration failed. Please try again.";
         }
     };
 }
+
 
 // LOGOUT
 
